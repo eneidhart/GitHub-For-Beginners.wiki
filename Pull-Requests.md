@@ -1,3 +1,4 @@
+![pull requests](https://help.github.com/assets/images/help/pull_requests/pull-request-review-page.png)
 ## What are Pull Requests?
 Pull requests are very simple, but very important parts of the GitHub flow. As you should already be familiar, any commits you make in a new branch will not be present in the master branch until you merge them in. A pull request is merely a request to merge a branch into another branch. They actually function in a very similar manner to [[issues|Issues]], which you should be familiar with before continuing.  Just like issues, pull requests can have comments, labels, milestones, assignees, and notifications.
 
