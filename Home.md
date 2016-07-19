@@ -1,3 +1,4 @@
+![GitHub](http://www.aha.io/assets/integration_logos/github-bb449e0ffbacbcb7f9c703db85b1cf0b.png)
 # GitHub For Beginners!
 Welcome to the GitHub For Beginners wiki! Here, we will go over the basics of some of the features of GitHub that are great for users of any degree of experience.  You probably already know that GitHub is great for version control, but did you know that it also provides many other great tools for managing and organizing your projects? 
 
