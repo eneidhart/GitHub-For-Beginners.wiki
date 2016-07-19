@@ -1,3 +1,4 @@
+![wiki](https://github.com/eneidhart/GitHub-For-Beginners/blob/master/Wiki.png)
 ## What is a Wiki?
 A wiki is a website that anyone can make edits to. This guide is actually a GitHub wiki! Your GitHub wiki can only be edited by those with permissions to view your repository. Think of it like Wikipedia for your repository-- you can pretty easily make any number of pages, and they're all supported by [markdown](https://guides.github.com/features/mastering-markdown/), just like many other features of GitHub. However, a handful of other edit modes are also supported. What you make is entirely up to you, but a wiki can be a fantastic way to document your code. Since the rest of your team in your repository can view it as well, keeping your wiki up to date with the latest information on your code can make it a valuable resource for them if they need to know more about your code. 
 
