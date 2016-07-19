@@ -4,7 +4,7 @@ Welcome to the GitHub For Beginners wiki! Here, we will go over the basics of so
 
 Once you've gotten comfortable with how commits, branching, forking, and merging work in GitHub repositories, you may notice some other tabs up at the top of your repository. What you can do in each of them will add a new way to make sure your repository stays organized and on track. In addition to the code tab, which shows the contents of your repository, there are also tabs for [[Issues|Issues]], [[Pull Requests|Pull-Requests]], and a [[Wiki|Wiki]]. We will discuss each of these tabs in depth in their own sections.
 
- 
+![tabs](https://github.com/eneidhart/GitHub-For-Beginners/blob/master/Tabs.png)
 
 ***
 Once you've gotten an understanding of the basics here, feel free to try out what you've learned here for yourself! You may find a need for some more advanced features about each of these topics, and you can find a lot of in-depth documentation on the [GitHub Help page](https://help.github.com/), but hopefully this guide will get you acquainted enough with these features to begin using them!
