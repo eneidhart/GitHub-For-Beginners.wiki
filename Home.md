@@ -1,7 +1,7 @@
 # GitHub For Beginners!
 Welcome to the GitHub For Beginners wiki! Here, we will go over the basics of some of the features of GitHub that are great for users of any degree of experience.  You probably already know that GitHub is great for version control, but did you know that it also provides many other great tools for managing and organizing your projects? 
 
-Once you've gotten comfortable with how commits, branching, forking, and merging work in GitHub repositories, you may notice some other tabs up at the top of your repository. What you can do in each of them will add a new way to make sure your repository stays organized and on track. In addition to the code tab, which shows the contents of your repository, there are also tabs for [[Issues|Issues]], Pull Requests, and a Wiki. We will discuss each of these tabs in depth in their own sections.
+Once you've gotten comfortable with how commits, branching, forking, and merging work in GitHub repositories, you may notice some other tabs up at the top of your repository. What you can do in each of them will add a new way to make sure your repository stays organized and on track. In addition to the code tab, which shows the contents of your repository, there are also tabs for [[Issues|Issues]], [[Pull Requests|Pull-Requests]], and a [[Wiki|Wiki]]. We will discuss each of these tabs in depth in their own sections.
 
  
 
