@@ -10,4 +10,6 @@ Primarily, pull requests are there to create a conversation with the rest of you
 Milestones are basically goals that you can set for your repository. Each issue and pull request can be assigned to a milestone, and multiple issues/pull requests can be assigned to the same milestone. It will have a title, and it can optionally have a description and a due date. It will track how complete it is by seeing what percentage of its issues and pull requests are closed, and can be opened and closed just like an issue or pull request. Issues and pull requests don't have to have a milestone, but milestones can be a great way of setting goals and making sure your projects stay on track. Milestones can be created from either the pull requests tab or the issues tab, since they are closely related to both of them. Just click on the "Milestones" button under either tab, then "New milestone".  
 
 ![new-milestone-1](https://github.com/eneidhart/GitHub-For-Beginners/blob/master/new-milestone-1.png)
+##### First click "Milestones"...
 ![new-milestone-2](https://github.com/eneidhart/GitHub-For-Beginners/blob/master/new-milestone-2.png)
+##### ...Then click "New milestone"
