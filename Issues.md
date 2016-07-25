@@ -11,7 +11,8 @@ Issues don't have to be bugs in your code; they could be nearly anything! Whenev
 * help wanted
 * invalid
 * question
-* wontfix
+* wontfix  
+
 These are not the only labels to choose from! Users have the option of creating a new label to describe their issue, and issues can have any number of labels!
 
 ### Updating Issues
