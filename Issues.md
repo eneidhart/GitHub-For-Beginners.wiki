@@ -1,8 +1,8 @@
 ![Issues](https://help.github.com/assets/images/help/issues/issues_landing_page.png)
 ## What are Issues?
 Issues are a great way to start keeping track of specific goals for your project. The best example of how to utilize the Issues feature is a bug tracker. Any time you discover a bug in your code, you can create a new issue in your repository to keep track of it. When you create a new issue, you have to give it a title. You can also add a comment attached to the event (creating the issue) to go into further detail, if you so choose. Once an issue has been created, a discussion of that issue is opened, allowing other users to add their own comments. Issues can easily be created using the "New Issue" button under the Issues tab.  
-IMAGE HERE
 
+![new issue](https://github.com/eneidhart/GitHub-For-Beginners/blob/master/new-issue.png)
 ### Labels
 ![labels](https://github.com/eneidhart/GitHub-For-Beginners/blob/master/Labels.png)
 Issues don't have to be bugs in your code; they could be nearly anything! Whenever you create an issue, you can decide to give it a label as well. If the issue is a bug, we would probably choose the "bug" label, but GitHub offers all the following labels:
